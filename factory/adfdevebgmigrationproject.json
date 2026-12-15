@@ -1,0 +1,16 @@
+{
+	"name": "adfdevebgmigrationproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9d74857c-95a8-4fb4-9caa-ae9b1d4be78a",
+		"tenantId": "2f8005d9-4b0a-4d42-8f2f-c68dd9d6cd42"
+	}
+}
