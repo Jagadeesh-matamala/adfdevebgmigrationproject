@@ -145,7 +145,12 @@
 									"referenceName": "Child Pipeline StoreProcedure",
 									"type": "PipelineReference"
 								},
-								"waitOnCompletion": true
+								"waitOnCompletion": true,
+								"parameters": {
+									"TableSchema": "@pipeline().parameters.TableSchema",
+									"TableName": "@pipeline().parameters.TableName",
+									"WatermarkColumn": "@pipeline().parameters.WatermarkColumn"
+								}
 							}
 						}
 					]
