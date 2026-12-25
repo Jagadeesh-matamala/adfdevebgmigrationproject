@@ -37,7 +37,8 @@
 								"type": "Expression"
 							}
 						}
-					}
+					},
+					"firstRowOnly": false
 				}
 			},
 			{
@@ -145,12 +146,7 @@
 									"referenceName": "Child Pipeline StoreProcedure",
 									"type": "PipelineReference"
 								},
-								"waitOnCompletion": true,
-								"parameters": {
-									"TableSchema": "@pipeline().parameters.TableSchema",
-									"TableName": "@pipeline().parameters.TableName",
-									"WatermarkColumn": "@pipeline().parameters.WatermarkColumn"
-								}
+								"waitOnCompletion": true
 							}
 						}
 					]
