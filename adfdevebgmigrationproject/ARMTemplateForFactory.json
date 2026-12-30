@@ -332,16 +332,16 @@
 								"type": "Expression"
 							},
 							"storedProcedureParameters": {
-								"TableSchema": {
+								"TableName": {
 									"value": {
-										"value": "@pipeline().parameters.TableSchema",
+										"value": "@pipeline().parameters.TableName",
 										"type": "Expression"
 									},
 									"type": "String"
 								},
-								"TableName": {
+								"TableSchema": {
 									"value": {
-										"value": "@pipeline().parameters.TableName",
+										"value": "@pipeline().parameters.TableSchema",
 										"type": "Expression"
 									},
 									"type": "String"
